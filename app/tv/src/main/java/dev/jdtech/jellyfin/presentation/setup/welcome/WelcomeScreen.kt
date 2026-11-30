@@ -70,7 +70,7 @@ fun WelcomeScreen(
                 else -> Unit
             }
             viewModel.onAction(action)
-        }
+        },
     )
 }
 
@@ -121,7 +121,8 @@ private fun WelcomeScreenLayout(
                 enabled = !state.isLoading,
             ) {
                 Text(
-                    text = stringResource(dev.jdtech.jellyfin.setup.R.string.welcome_btn_learn_more)
+                    text =
+                        stringResource(dev.jdtech.jellyfin.setup.R.string.welcome_btn_learn_more),
                 )
             }
             if (state.showManualServerFallback) {
