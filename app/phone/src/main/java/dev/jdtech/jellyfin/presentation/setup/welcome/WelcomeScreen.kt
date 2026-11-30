@@ -62,7 +62,7 @@ fun WelcomeScreen(
                 else -> Unit
             }
             viewModel.onAction(action)
-        }
+        },
     )
 }
 
